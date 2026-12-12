@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Stockly</string>
+    <string name="developer_info">Stockly project team</string>
+    <string name="project_info">Smart-shelf inventory monitoring: ESP32 + HX711 load cell, local Wi-Fi server and real-time Android alerts.</string>
+</resources>

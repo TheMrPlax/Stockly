@@ -1,0 +1,31 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle and Android build output (project may live at repository root/android)
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Node.js dependencies and logs
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+secrets/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp

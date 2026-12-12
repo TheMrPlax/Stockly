@@ -1,0 +1,15 @@
+{
+  "name": "stockly-server",
+  "version": "1.0.0",
+  "description": "Stockly local inventory monitoring server with simulator and WebSocket/REST API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
